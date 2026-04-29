@@ -38,7 +38,7 @@ def control_digitos(base):
             return digitos_correctos
         
 
-base = input("Ingrese la base (2, 8, 16): ")
+base = input("Ingrese la base (2, 8, 16): ").strip()
 while not base.isdigit() or base not in ['2', '8', '16']:
     print("Valor incorrecto, por favor ingrese una base correcta.")
     base = input("Ingrese la base (2, 8, 16): ")
@@ -46,7 +46,7 @@ while not base.isdigit() or base not in ['2', '8', '16']:
 
 def pedir_y_validar_numero(mensaje, digitos_correctos):
     while True:
-        numero = input(mensaje)
+        numero = input(mensaje).strip()
         numero = numero.upper()  
         valido = True
         for caracter in numero:
